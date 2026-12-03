@@ -5,7 +5,11 @@ on:
       - main # 仅当推送到main分支才会运行
   schedule:
     - cron: '0 21 * * *'
+  workflow_dispatch:
 
+permissions:
+  contents: write
+  
 jobs:
   build:
     runs-on: ubuntu-latest
